@@ -46,6 +46,7 @@ export default function Result({
                             {rank}. {result?.name}
                         </Typography>
                         <Image src={beachImage} alt="neighboorhood" width={300} height={200} />
+                        <br/>
                         {
                             matches.map((x, index) =>
                                 ( <Stack key={index} direction="row" sx={{ textAlign: "left" }} spacing={2}>
