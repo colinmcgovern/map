@@ -63,18 +63,18 @@ export default function DetailsBar({
                                 <CloseIcon />
                             </Button>
                             
-                            <Typography variant="h2" sx={{ textAlign: "left !important" }}>
+                            <Typography variant="h1" sx={{ textAlign: "left !important" }}>
                                 {selectedRegion.properties.neighborhoods[0].neighborhood}
                             </Typography>
                             <Image src={beachImage} alt="neighboorhood" width={200} height={200} />
                             <Stack sx={{ textAlign: "left"}} spacing={2}>
-                                <Typography variant="h3">
+                                <Typography variant="h2">
                                     Median Income: ${Math.round(selectedRegion.properties.median_income)}
                                 </Typography>
-                                <Typography variant="h3">
+                                <Typography variant="h2">
                                     Median Rent: ${Math.round(selectedRegion.properties.median_rent)}
                                 </Typography>
-                                <Typography variant="h3">
+                                <Typography variant="h2">
                                     {Math.round(selectedRegion.properties.pct_poverty)}% of the population in this region lives in poverty.
                                 </Typography>
                             </Stack>
