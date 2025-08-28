@@ -74,6 +74,8 @@ export default function Home() {
         results={results}
         isShowing={isResultsShowing}
         setIsShowing={setIsResultsShowing}
+        setHoveredRegion={setHoveredRegion}
+        setSelectedRegion={setSelectedRegion}
       />
       <DetailsBar
         selectedRegion={selectedRegion}
@@ -85,6 +87,8 @@ export default function Home() {
         numTimesLaunched={numTimesFiltersLaunched}
       />
       <DynamicMap
+      hoveredRegion={hoveredRegion}
+      selectedRegion={selectedRegion}
         setHoveredRegion={setHoveredRegion}
         setSelectedRegion={setSelectedRegion}
       />

@@ -66,6 +66,7 @@ export default function mainFilters({
     const [incomeLow, setIncomeLow] = useState(0)
     const [incomeHigh, setIncomeHigh] = useState(0)
     useEffect(() => {
+        if(numRequested === 0) return;
         fetch('https://dx77bhqunmblbyoaxsdjli5a6m0whtuz.lambda-url.us-east-1.on.aws/search?incomeLow='+incomeLow+"&incomeHigh="+incomeHigh)
             .then((data) => {
                 console.log('Success:', data);
@@ -78,9 +79,6 @@ export default function mainFilters({
                 console.error('Error:', error);
             });
     }, [numRequested])
-
-    console.log("results")
-    console.log(results)
 
     return (
         <Dialog

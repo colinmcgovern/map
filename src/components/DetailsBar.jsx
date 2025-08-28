@@ -10,7 +10,7 @@ import Image from 'next/image';
 
 import styles from "@/app/constants/style";
 
-import beachImage from "../../public/images/beach.jpg";
+import beachImage from "../../public/images/sunset.webp";
 
 export default function DetailsBar({
     selectedRegion,
@@ -66,15 +66,15 @@ export default function DetailsBar({
                             <Typography variant="h1" sx={{ textAlign: "left !important" }}>
                                 {selectedRegion.properties.neighborhoods[0].neighborhood}
                             </Typography>
-                            <Image src={beachImage} alt="neighboorhood" width={200} height={200} />
+                            <Image src={beachImage} alt="neighboorhood" width={300} height={200} />
                             <Stack sx={{ textAlign: "left"}} spacing={2}>
-                                <Typography variant="h2">
+                                <Typography variant="h3">
                                     Median Income: ${Math.round(selectedRegion.properties.median_income)}
                                 </Typography>
-                                <Typography variant="h2">
+                                <Typography variant="h3">
                                     Median Rent: ${Math.round(selectedRegion.properties.median_rent)}
                                 </Typography>
-                                <Typography variant="h2">
+                                <Typography variant="h3">
                                     {Math.round(selectedRegion.properties.pct_poverty)}% of the population in this region lives in poverty.
                                 </Typography>
                             </Stack>

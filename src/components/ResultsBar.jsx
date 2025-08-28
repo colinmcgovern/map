@@ -19,6 +19,8 @@ export default function ResultsBar({
     results,
     isShowing,
     setIsShowing,
+    setHoveredRegion,
+    setSelectedRegion,
 }) {
     return (
         <>
@@ -94,6 +96,8 @@ export default function ResultsBar({
                                         key={index}
                                         result={result}
                                         rank={index+1}
+                                        setHoveredRegion={setHoveredRegion}
+                                        setSelectedRegion={setSelectedRegion}
                                     />
                                 ))
                             }
